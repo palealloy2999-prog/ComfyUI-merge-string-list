@@ -1,4 +1,4 @@
-# ComfyUI-marge-string-list
+# Merge String List
 
 ComfyUIのカスタムノードで、複数のテキストまたはタグリストをマージするためのツールです。WD14 Taggerなどのタグ生成ノードの出力を統合するのに最適です。
 
@@ -17,7 +17,7 @@ ComfyUI の custom_nodes ディレクトリに本リポジトリをクローン�
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/palealloy2999-prog/ComfyUI-marge-string-list.git
+git clone https://github.com/palealloy2999-prog/ComfyUI-merge-string-list.git
 ```
 
 ## ノード: Merge String List

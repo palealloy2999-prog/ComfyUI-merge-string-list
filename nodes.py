@@ -1,7 +1,7 @@
 import re
 
 
-class MargeStringList:
+class MergeStringList:
     @classmethod
     def INPUT_TYPES(cls):
         return {
@@ -100,9 +100,9 @@ class MargeStringList:
 
 
 NODE_CLASS_MAPPINGS = {
-    "MargeStringList": MargeStringList,
+    "MergeStringList": MergeStringList,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "MargeStringList": "Merge String List",
+    "MergeStringList": "Merge String List",
 }
